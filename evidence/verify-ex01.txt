@@ -1,0 +1,8 @@
+﻿=== Ex01 Verification ===
+Build: vite build -> OK (0 errors)
+Checked against docs/design-decisions.md:
+1. Date/Time format: formatDate() -> "Thứ Hai, 14/12", time -> "09:00–10:00" (en-dash)
+2. Card list: .booking-list / .booking-card (removed <table>)
+3. Primary color #b3121b, button border-radius 8px (removed .btn-cancel #1d4ed8 / 2px)
+4. Inline cancel confirmation: "Chắc chắn hủy" + "Giữ lại" on card (no window.confirm)
+5. Empty state: .empty-state with message and "Đặt phòng" button calling onBookRoom
